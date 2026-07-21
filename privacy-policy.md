@@ -1,61 +1,43 @@
-# Privacy Policy
+# Privacy Policy — Personal Furniture Catalog App
 
-## Introduction
+This is a personal, non-commercial application used only by its developer
+(the account owner) to build a private, local catalog of furniture items
+saved to their own Pinterest board.
 
-This Privacy Policy describes how we collect, use, and share information about you when you use our services.
+## What data this app accesses
 
-## Information We Collect
+With the account owner's own Pinterest login and consent (via Pinterest's
+official OAuth flow), this app reads:
+- The names/titles of the account owner's own Pinterest boards
+- Pins (images, titles, notes, links) on one board the owner selects
 
-We may collect information you provide directly, such as:
-- Name and contact information
-- Account credentials
-- Content you create or upload
-- Communications you send us
+## What this app does with that data
 
-We also automatically collect certain information about your device and how you interact with our services, including:
-- IP address
-- Browser type and version
-- Pages visited and time spent
-- Referring/exit pages
+- Pin images and metadata are downloaded and stored **only on the account
+  owner's own local computer**.
+- The data is used to generate a local HTML catalog file for the owner's
+  personal reference (e.g. cataloging furniture for resale or organization).
+- Pin images may be sent to Anthropic's Claude API (an AI vision service)
+  solely to classify furniture type in a photo. See Anthropic's privacy
+  policy at https://www.anthropic.com/legal/privacy for how they handle
+  data sent to their API.
 
-## How We Use Your Information
+## What this app does NOT do
 
-We use the information we collect to:
-- Provide, maintain, and improve our services
-- Process transactions
-- Send you technical notices and updates
-- Respond to your inquiries
-- Monitor and analyze usage patterns
-- Comply with legal obligations
+- It does not share, sell, publish, or transmit any Pinterest data to any
+  third party other than the Anthropic API call described above.
+- It does not access any Pinterest account other than the developer's own.
+- It has no server component and no database — all data stays local.
+- It does not use data for advertising or analytics.
 
-## Information Sharing
+## Data retention and deletion
 
-We do not sell or rent your personal information. We may share information in the following circumstances:
-- With service providers who assist us in operating our services
-- When required by law or legal process
-- To protect our rights, privacy, safety, or property
-- With your consent
+All downloaded data is stored locally in the app's own working directory.
+The account owner may delete it at any time by deleting that directory.
+Revoking the app's access from Pinterest account settings immediately
+stops any further API access.
 
-## Data Security
+## Contact
 
-We implement appropriate technical and organizational measures to protect your information against unauthorized access, alteration, disclosure, or destruction. However, no method of transmission over the internet is completely secure.
-
-## Your Rights
-
-You may have certain rights regarding your personal information, including:
-- The right to access your information
-- The right to correct inaccurate information
-- The right to request deletion of your information
-- The right to opt-out of certain communications
-
-## Contact Us
-
-If you have questions about this Privacy Policy or our privacy practices, please contact us at [contact information].
-
-## Changes to This Policy
-
-We may update this Privacy Policy from time to time. We will notify you of any material changes by posting the updated policy on our website with an updated effective date.
-
----
-
-**Effective Date:** July 21, 2026
+For questions about this app, contact the developer at:
+aminimalistartling@gmail.com
